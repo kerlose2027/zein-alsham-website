@@ -1,0 +1,6 @@
+{
+  "name": "Zein Al Sham | مطعم زين الشام",
+  "description": "Authentic Syrian and Middle Eastern charcoal grills, kebabs, mezze, and sandwiches in Ardiya, Kuwait.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
